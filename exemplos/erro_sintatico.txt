@@ -1,0 +1,9 @@
+PROGRAMA
+VARIAVEIS A, B;
+
+A <- 1;
+SE (A > 0)
+    B <- 2
+FIM
+
+FIM

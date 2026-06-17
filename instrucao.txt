@@ -1,0 +1,13 @@
+COMPONENTES DO COMPILADOR:
+* Léxico
+* Sintático
+* Semântico
+
+PELO MENOS OS SEGUINTES COMANDOS:
+* Atribuição
+* Seleção
+* Repetição
+
+FUNCIONAMENTO:
+* Entrada em uma linguagem
+* Saída em outra linguagem

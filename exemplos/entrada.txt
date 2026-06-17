@@ -1,0 +1,46 @@
+PROGRAMA
+VARIAVEIS N, I, FAT, SOMA, RESTO;
+
+LER(N);
+
+FAT <- 1;
+PARA I <- 1 ATE N
+    FAT <- FAT * I
+FIM_PARA;
+
+ESCREVER(FAT);
+
+SOMA <- 0;
+I <- 1;
+ENQUANTO (I <= N)
+    SOMA <- SOMA + I;
+    I <- I + 1
+FIM_ENQUANTO;
+
+ESCREVER(SOMA);
+
+SE (SOMA > 10)
+    ESCREVER(1)
+SENAO
+    ESCREVER(0)
+FIM_SE;
+
+RESTO <- N % 2;
+CASO
+    QUANDO (RESTO == 0) FACA
+        ESCREVER(2)
+    QUANDO (RESTO == 1) FACA
+        ESCREVER(3)
+FIM_CASO;
+
+FACA 3 VEZES
+    ESCREVER(N)
+FIM_FACA;
+
+I <- 0;
+REPITA
+    I <- I + 1;
+    ESCREVER(I)
+ATE (I >= 3)
+
+FIM

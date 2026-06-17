@@ -1,0 +1,6 @@
+PROGRAMA
+VARIAVEIS A;
+
+A <- 1 & 2
+
+FIM
