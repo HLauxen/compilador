@@ -12,12 +12,16 @@
 # embutido no Android Studio / IntelliJ (util quando o Java nao esta no PATH).
 # ---------------------------------------------------------------------------
 param(
-    [string]$Entrada = "entrada.txt",
-    [string]$Saida   = "saida.js"
+    [string]$Entrada = "exemplos\entrada.txt",
+    [string]$Saida   = "exemplos\saida.js"
 )
 
 $ErrorActionPreference = "Stop"
 $raiz = $PSScriptRoot
+
+# Resolve caminhos relativos em relacao a pasta do projeto (e nao ao diretorio atual)
+if (-not [System.IO.Path]::IsPathRooted($Entrada)) { $Entrada = Join-Path $raiz $Entrada }
+if (-not [System.IO.Path]::IsPathRooted($Saida))   { $Saida   = Join-Path $raiz $Saida }
 
 function Find-Tool($nome) {
     $cmd = Get-Command $nome -ErrorAction SilentlyContinue

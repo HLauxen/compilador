@@ -1,0 +1,11 @@
+# Artefatos de compilacao Java
+out/
+*.class
+
+# Arquivos da IDE
+.idea/
+*.iml
+
+# Arquivos temporarios
+*.tmp
+_lixo.js

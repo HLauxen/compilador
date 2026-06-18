@@ -61,6 +61,9 @@ compilador/
 
 ```powershell
 # compila tudo e roda em cima do exemplo
+# (sem argumentos ja usa exemplos\entrada.txt -> exemplos\saida.js)
+.\compilador.ps1
+# ou informando os arquivos:
 .\compilador.ps1 exemplos\entrada.txt exemplos\saida.js
 
 # depois, executa o JavaScript gerado passando a entrada do programa

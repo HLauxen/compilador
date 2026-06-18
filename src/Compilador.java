@@ -161,11 +161,17 @@ public class Compilador {
     // Programa principal
     // ======================================================================
     public static void main(String[] args) {
-        String arquivoEntrada = (args.length >= 1) ? args[0] : "entrada.txt";
-        String arquivoSaida   = (args.length >= 2) ? args[1] : "saida.js";
+        String arquivoEntrada = (args.length >= 1) ? args[0] : "exemplos/entrada.txt";
+        String arquivoSaida   = (args.length >= 2) ? args[1] : "exemplos/saida.js";
 
         try {
-            fonte = new String(Files.readAllBytes(Paths.get(arquivoEntrada)), StandardCharsets.UTF_8);
+            java.nio.file.Path caminhoEntrada = Paths.get(arquivoEntrada);
+            if (!Files.exists(caminhoEntrada)) {
+                System.err.println("Arquivo de entrada nao encontrado: " + caminhoEntrada.toAbsolutePath());
+                System.err.println("Informe o caminho do programa-fonte, ex.: java -cp out Compilador exemplos/entrada.txt saida.js");
+                System.exit(1);
+            }
+            fonte = new String(Files.readAllBytes(caminhoEntrada), StandardCharsets.UTF_8);
 
             // Inicializa o lexico
             pos = 0;
