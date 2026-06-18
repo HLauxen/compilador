@@ -1,0 +1,13 @@
+PROGRAMA
+VARIAVEIS X, Y;
+
+LER(X);
+Y <- X * 2;
+
+SE (Y > 10)
+    ESCREVER(Y)
+SENAO
+    ESCREVER(0)
+FIM_SE
+
+FIM
